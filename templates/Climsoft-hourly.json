@@ -1,14 +1,14 @@
 {
     "conformsTo": "csv2bufr-template-v2.json",
     "metadata": {
-        "label": "Surface land stations export from Climsoft CDMS",
+        "label": "Climsoft hourly",
         "description": "Mapping template for converting CSV data from Climsoft to BUFR sequence 301150, 307080, 002176, 002177, 302040, 004024, 101010, 307063",
-        "version": "1",
+        "version": "2",
         "author": "David I. Berry",
-        "editor": "Alberto Helguera",
+        "editor": "@david-i-berry",
         "dateCreated": "2025-10-03",
-        "dateModified": "2026-03-12",
-        "id": "e29a0d19-dcc8-4194-bddd-2e5239c9aee8"
+        "dateModified": "2026-12-10",
+        "id": "a95f5664-06f4-4055-b21b-32fd6332aafb"
     },
     "inputShortDelayedDescriptorReplicationFactor": [],
     "inputDelayedDescriptorReplicationFactor": [4,0],
