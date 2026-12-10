@@ -1,8 +1,8 @@
-Surface land stations (Campbell - Africa)
-=========================================
+CampbellAfrica-v1 (pilot-2021)
+==============================
 
 :Template: :template:`CampbellAfrica-v1-template.json`
-:Version: 1
+:Version: 2
 :BUFR sequence: ``301150, 307080``
 :Data category / sub-category: 0 / 6
 :Header rows: 4 (column names in row 2)

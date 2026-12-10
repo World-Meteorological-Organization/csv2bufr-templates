@@ -1,5 +1,5 @@
-daycli-307095
-=============
+DayCLI (307095)
+===============
 
 :Template: :template:`daycli-307095.json`
 :DAYCLI version: 3

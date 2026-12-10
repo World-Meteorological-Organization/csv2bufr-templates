@@ -1,10 +1,10 @@
-daycli-template (deprecated)
-============================
+DayCLI (307075)
+===============
 
 :Status: **Deprecated**, replaced by :doc:`daycli` (307095)
 :Template: :template:`daycli-template.json`
 :DAYCLI version: 2
-:Template version: 3
+:Template version: 4
 :BUFR sequence: ``307075``
 :Data category / sub-category: 0 / 21
 :Template schema: ``csv2bufr-template-v2.json``
