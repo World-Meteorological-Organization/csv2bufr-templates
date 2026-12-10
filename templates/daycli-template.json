@@ -1,7 +1,7 @@
 {
     "conformsTo": "csv2bufr-template-v2.json",
     "metadata": {
-        "label": "DayCLI",
+        "label": "DayCLI (307075)",
         "description": "Mapping template for converting daily climate CSV data to BUFR sequence 307075",
         "version": "4",
         "author": "David I. Berry",
