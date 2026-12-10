@@ -36,4 +36,5 @@ Adapting a template
 If your CSV file does not match one of the templates exactly, copy the closest
 template and edit the column names in the ``data:<column>`` references to
 match your file. Remember to update the ``metadata`` block (``label``,
-``description``, ``version``, ``author``, ``dateModified`` and a new ``id``).
+``description``, ``version``, ``author`` and a new ``id``). Set
+``dateModified`` in a v2 template or ``dateReleased`` in a v4 template.

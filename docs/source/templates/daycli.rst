@@ -1,18 +1,18 @@
-daycli-v3
-=========
+daycli-307095
+=============
 
-:Template: :template:`daycli-v3.json`
+:Template: :template:`daycli-307095.json`
 :DAYCLI version: 3
 :BUFR sequence: ``307095``
 :Data category / sub-category: 0 / 21
 :Template schema: ``csv2bufr-template-v4.json``
 :Header rows: 1 (column names in row 1)
-:Sample data: :sample:`daycli-v3.csv`
+:Sample data: :sample:`daycli-307095.csv`
 
 Template for version 3 of the DAYCLI data format (BUFR sequence 307095).
-The template sets ``"pack_subsets": true``, so all rows in the CSV file are
-encoded as subsets of a single BUFR message, rather than one message per
-row. This requires a version of csv2bufr that supports the
+The template sets ``"pack_subsets": true``, so the rows for each station are
+encoded as subsets of a single BUFR message, giving one message per station
+rather than one message per row. This requires a version of csv2bufr that supports the
 ``csv2bufr-template-v4.json`` schema.
 
 This is the current DAYCLI template. The template for the deprecated DAYCLI
@@ -319,7 +319,7 @@ File format
   so their order does not matter, but every column listed below must be
   present.
 * One row per station per Attribution day. Each row becomes one subset, and
-  all rows in the file are packed into a single BUFR message.
+  the rows for each station are packed into a single BUFR message.
 * An empty cell is encoded as missing. Values that are not measured, not
   available or not known should be left empty rather than filled with a
   placeholder such as ``-999``.

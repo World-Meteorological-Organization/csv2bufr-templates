@@ -25,7 +25,7 @@ Template structure
 
 Each template declares the version of the csv2bufr template schema it
 conforms to in ``conformsTo``. Most templates in this repository conform to
-``csv2bufr-template-v2.json``. Newer templates, such as ``daycli-v3.json``,
+``csv2bufr-template-v2.json``. Newer templates, such as ``daycli-307095.json``,
 conform to ``csv2bufr-template-v4.json``, which allows multiple CSV rows to be
 encoded as subsets of a single BUFR message (``pack_subsets``). These require
 a version of csv2bufr that supports the v4 schema.
@@ -58,6 +58,25 @@ The templates share the same top-level layout, shown here for a v2 template:
        "data": [
            {"eccodes_key": "#1#airTemperature", "value": "data:air_temperature"}
        ]
+   }
+
+The ``metadata`` block is simpler in v4 templates. Only ``label``,
+``description``, ``version`` and ``id`` are required, and ``author`` and
+``editor`` are optional. A single ``dateReleased`` replaces ``dateCreated``
+and ``dateModified``. The optional ``deprecates`` and ``deprecatedBy`` lists
+give the ids of the templates that this template replaces or is replaced by:
+
+.. code-block:: json
+
+   "metadata": {
+       "label": "...",
+       "description": "...",
+       "version": "...",
+       "author": "...",
+       "editor": "...",
+       "dateReleased": "YYYY-MM-DD",
+       "id": "<uuid>",
+       "deprecates": ["<uuid>"]
    }
 
 Values are given as ``const:<value>`` for fixed values, ``data:<column>`` for

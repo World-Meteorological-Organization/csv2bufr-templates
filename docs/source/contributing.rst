@@ -29,17 +29,24 @@ Versions and provenance
 Every change to a template that is published must be traceable, so that a
 BUFR message, or an error found in one, can be linked back to the exact
 mapping used to produce it. The ``metadata`` block of each template records
-this:
+this. In a v4 template it contains:
 
-``version``
+``label`` and ``description`` (required)
+   A short name for the template and a sentence on what it encodes.
+
+``version`` (required)
    The template version. Increase it for every published change.
 
-``id``
+``id`` (required)
    A UUID that identifies this template **at this version**. Generate a new
    UUID (version 4) whenever the version changes; never reuse an ``id``.
 
-``dateModified`` and ``editor``
-   The date of the current version and the person who made it.
+``dateReleased``
+   The date this version of the template was released, as ``YYYY-MM-DD``.
+
+``author`` and ``editor``
+   The person who created the template and the person who made the current
+   version, given as GitHub handles, for example ``@david-i-berry``.
 
 ``references``
    The documents the template has been checked against, for example the
@@ -47,11 +54,10 @@ this:
    edition used. The BUFR master table version is given separately in the
    template's ``masterTablesVersionNumber``.
 
-``history``
-   One entry per version, oldest first, each with ``version``, ``id``,
-   ``date``, ``editor`` and ``changes``, and optionally ``references`` to the
-   regulations that motivated the change. The last entry must match the
-   current ``version`` and ``id``.
+``deprecates`` and ``deprecatedBy``
+   The ``id`` values of the templates that this template replaces, or that
+   replace it. Use these when a new template takes over from an existing one,
+   for example after a change of BUFR sequence.
 
 For example:
 
@@ -59,28 +65,28 @@ For example:
 
    {
        "metadata": {
-           "label": "CLIMAT",
-           "version": "1.1",
-           "editor": "...",
-           "dateModified": "2026-10-07",
-           "id": "c802d3c6-fc95-443d-96db-41ff373a90b2",
+           "label": "DAYCLI",
+           "description": "Sequence for version 3 of the DAYCLI data format.",
+           "version": "1",
+           "author": "@david-i-berry",
+           "editor": "@alhelguera",
+           "dateReleased": "2026-10-16",
+           "id": "ba02512f-c312-4778-aed0-b18c30d12f4e",
+           "deprecates": ["2fe51aa5-d98a-4712-9954-45c7075462da"],
            "references": [
                {
                    "title": "Manual on Codes (WMO-No. 306), Volume I.2",
-                   "edition": "2023",
-                   "section": "B/C30 - Regulations for reporting CLIMAT data in TDCF"
+                   "section": "BUFR Table D - 3 07 095"
                }
-           ],
-           "history": [
-               {"version": "1.0", "id": "99cad042-a73d-40a9-a646-cf140612394d",
-                "date": "2025-07-09", "editor": "...", "changes": "Initial version."},
-               {"version": "1.1", "id": "c802d3c6-fc95-443d-96db-41ff373a90b2",
-                "date": "2026-10-07", "editor": "...",
-                "changes": "Start of month fixed to day 1, 00:00.",
-                "references": ["B/C30.1.1", "B/C30.2.1.2"]}
            ]
        }
    }
+
+v2 templates record the date of the current version in ``dateModified``
+instead of ``dateReleased``, and may include a ``history`` list with one entry
+per version, oldest first, each with ``version``, ``id``, ``date``,
+``editor`` and ``changes``. The last entry must match the current ``version``
+and ``id``. v4 templates have no ``history``.
 
 Update the version shown on the template's documentation page at the same
 time.

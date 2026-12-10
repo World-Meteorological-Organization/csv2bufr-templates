@@ -14,8 +14,8 @@ template's BUFR sequence and expected input.
    * - :doc:`aws`
      - ``aws-template.json``
      - ``301150, 307096``
-   * - :doc:`daycli-v3 <daycli>`
-     - ``daycli-v3.json``
+   * - :doc:`daycli-307095 <daycli>`
+     - ``daycli-307095.json``
      - ``307095``
    * - :doc:`daycli-template (deprecated) <daycli-v2>`
      - ``daycli-template.json``
