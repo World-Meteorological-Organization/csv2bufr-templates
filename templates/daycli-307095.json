@@ -1,14 +1,14 @@
 {
     "conformsTo": ["csv2bufr-template-v4.json"],
     "metadata": {
-          "label": "DAYCLI",
-          "description": "Sequence for version 3 of the DAYCLI data format.",
+          "label": "DayCLI (307095)",
+          "description": "Sequence for version 3 of the DAYCLI data format (307095).",
           "version": "1",
           "author": "@david-i-berry",
-          "editor": "@alhelguera",
-          "dateReleased": "2026-10-16",
+          "editor": "@david-i-berry",
+          "dateReleased": "2026-12-10",
           "id": "ba02512f-c312-4778-aed0-b18c30d12f4e",
-          "deprecates": ["2fe51aa5-d98a-4712-9954-45c7075462da"],
+          "deprecates": ["2fe51aa5-d98a-4712-9954-45c7075462da","609e6212-432c-48df-8bcf-d7d554e8c398"],
           "references": [
               {
                   "title": "Manual on Codes (WMO-No. 306), Volume I.2",

@@ -1,14 +1,14 @@
 {
     "conformsTo": "csv2bufr-template-v2.json",
     "metadata": {
-        "label": "Surface land stations (Campbell - Africa)",
+        "label": "CampbellAfrica-v1 (pilot-2021)",
         "description": "Mapping template for converting CSV data from Campbell data loggers configured and deployed in Africa to BUFR seqeunce 301150, 307080.",
-        "version": "1",
+        "version": "2",
         "author": "David I. Berry",
-        "editor": "",
+        "editor": "@david-i-berry",
         "dateCreated": "2024-02-14",
-        "dateModified": "",
-        "id": "52915a45-02ab-4959-8e3b-9c8c26ddd18b"
+        "dateModified": "2026-12-10",
+        "id": "b5653247-b260-449e-856f-f3711965792b"
     },
     "inputShortDelayedDescriptorReplicationFactor": [],
     "inputDelayedDescriptorReplicationFactor": [0,0],

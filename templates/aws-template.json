@@ -1,14 +1,14 @@
 {
     "conformsTo": "csv2bufr-template-v2.json",
     "metadata": {
-        "label": "Surface land stations (AWS)",
+        "label": "AWS (GBON minimal)",
         "description": "Mapping template for converting CSV data from simplified automatic weather station file to BUFR sequence 301150, 307096",
-        "version": "6",
+        "version": "7",
         "author": "David I. Berry",
-        "editor": "David I. Berry",
+        "editor": "@david-i-berry",
         "dateCreated": "2023-09-01",
-        "dateModified": "2026-10-07",
-        "id": "1d3daee7-9fe6-4170-a2a9-1946ebf2806e",
+        "dateModified": "2026-12-10",
+        "id": "a9089510-4f81-4c9e-a4a7-9ee42b741983",
         "references": [
             {
                 "title": "Manual on Codes (WMO-No. 306), Volume I.2",
@@ -29,6 +29,14 @@
                 "date": "2026-10-07",
                 "editor": "David I. Berry",
                 "changes": "anemometer_height mapped to #4#heightOfSensorAboveLocalGroundOrDeckOfMarinePlatform (wind sensor height in 3 07 096). In version 5 it was mapped to #8#, the precipitation gauge height, so the anemometer height was overwritten by rain_sensor_height and encoded as missing.",
+                "references": ["BUFR Table D 3 07 096"]
+            },
+            {
+                "version": "7",
+                "id": "a9089510-4f81-4c9e-a4a7-9ee42b741983",
+                "date": "2026-12-10",
+                "editor": "@david-i-berry",
+                "changes": "Label updated to be consistent with WIS2 box labels",
                 "references": ["BUFR Table D 3 07 096"]
             }
         ]
