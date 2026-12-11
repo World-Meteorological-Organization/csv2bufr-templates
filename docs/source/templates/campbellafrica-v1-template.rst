@@ -1,12 +1,13 @@
-Surface land stations (Campbell - Africa)
-=========================================
+CampbellAfrica-v1 (pilot-2021)
+==============================
 
 :Template: :template:`CampbellAfrica-v1-template.json`
-:Version: 1
+:Template version: 2
 :BUFR sequence: ``301150, 307080``
 :Data category / sub-category: 0 / 6
+:Template schema: ``csv2bufr-template-v2.json``
 :Header rows: 4 (column names in row 2)
-:Sample data: *To be added.*
+:Sample data: `0-454-2-awsnamitambo_2021-11-18_0955.bufr`
 
 Mapping template for converting CSV data from Campbell data loggers configured and deployed in Africa to BUFR seqeunce 301150, 307080.
 

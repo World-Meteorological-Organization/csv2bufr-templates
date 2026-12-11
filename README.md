@@ -1,5 +1,7 @@
 ## csv2bufr-templates
 
+[![Documentation Status](https://app.readthedocs.org/projects/csv2bufr-templates/badge/?version=latest)](https://csv2bufr-templates.readthedocs.io/en/latest/)
+
 Repository for csv2bufr templates
 
 > **Note:** The templates in this repository are example templates provided to assist with encoding observational data to BUFR format using [csv2bufr](https://github.com/wmo-im/csv2bufr). They are **not** official WMO data formats or standards. Users are responsible for ensuring that any encoded data meets the requirements of the intended data exchange or submission.

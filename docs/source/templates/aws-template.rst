@@ -1,10 +1,11 @@
-Surface land stations (AWS)
-===========================
+AWS (GBON minimal)
+==================
 
 :Template: :template:`aws-template.json`
-:Version: 6
+:Template version: 7
 :BUFR sequence: ``301150, 307096``
 :Data category / sub-category: 0 / 2
+:Template schema: ``csv2bufr-template-v2.json``
 :Header rows: 1 (column names in row 1)
 :Sample data: :sample:`aws_sample.csv`
 

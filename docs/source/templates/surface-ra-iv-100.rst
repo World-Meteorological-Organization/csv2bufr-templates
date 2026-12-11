@@ -2,9 +2,10 @@ Surface-RA-IV-100
 =================
 
 :Template: :template:`Surface-RA-IV-100.json`
-:Version: 1
+:Template version: 1
 :BUFR sequence: ``301150, 307084, 014018, 007032, 013155, 007032, 103000, 031001, 007061, 012030, 013111, 007032, 012102, 007032, 004024, 013011``
 :Data category / sub-category: 0 / 2
+:Template schema: ``csv2bufr-template-v2.json``
 :Header rows: 1 (column names in row 1)
 :Sample data: *To be added.*
 
