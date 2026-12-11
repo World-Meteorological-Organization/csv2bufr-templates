@@ -2,7 +2,7 @@ DayCLI (307095)
 ===============
 
 :Template: :template:`daycli-307095.json`
-:DAYCLI version: 3
+:Template version: 1
 :BUFR sequence: ``307095``
 :Data category / sub-category: 0 / 21
 :Template schema: ``csv2bufr-template-v4.json``
@@ -17,7 +17,7 @@ rather than one message per row. This requires a version of csv2bufr that suppor
 
 This is the current DAYCLI template. The template for the deprecated DAYCLI
 version 2 (sequence 307075), ``daycli-template.json``, is described in
-:doc:`daycli-v2`.
+:doc:`daycli-template`.
 
 Background
 ----------

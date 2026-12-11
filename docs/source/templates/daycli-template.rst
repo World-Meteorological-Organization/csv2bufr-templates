@@ -1,9 +1,8 @@
 DayCLI (307075)
 ===============
 
-:Status: **Deprecated**, replaced by :doc:`daycli` (307095)
+:Status: **Deprecated**, replaced by :doc:`daycli-307095` (307095)
 :Template: :template:`daycli-template.json`
-:DAYCLI version: 2
 :Template version: 4
 :BUFR sequence: ``307075``
 :Data category / sub-category: 0 / 21
@@ -20,7 +19,7 @@ single subset.
    **Deprecated.** DAYCLI version 2 (sequence 307075) has been replaced by
    version 3 (sequence 307095). This template is kept for users who still
    exchange DAYCLI data using sequence 307075. New implementations should
-   use :doc:`daycli`.
+   use :doc:`daycli-307095`.
 
 Background
 ----------

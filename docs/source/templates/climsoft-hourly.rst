@@ -2,13 +2,15 @@ Climsoft hourly
 ===============
 
 :Template: :template:`Climsoft-hourly.json`
-:Version: 2
+:Template version: 2
 :BUFR sequence: ``301150, 307080, 002176, 002177, 302040, 004024, 101010, 307063``
 :Data category / sub-category: 0 / 2
+:Template schema: ``csv2bufr-template-v2.json``
 :Header rows: 1 (column names in row 1)
 :Sample data: :sample:`climsoft.csv`
 
-Mapping template for converting CSV data from Climsoft to BUFR sequence 301150, 307080, 002176, 002177, 302040, 004024, 101010, 307063
+Mapping template for converting CSV data from Climsoft to BUFR sequence 301150, 307080, 002176, 002177, 302040, 004024,
+101010, 307063
 
 Input CSV
 ---------

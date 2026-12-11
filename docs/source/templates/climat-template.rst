@@ -2,9 +2,10 @@ CLIMAT
 ======
 
 :Template: :template:`climat-template.json`
-:Version: 1.1
+:Template version: 1.1
 :BUFR sequence: ``301150, 307073``
 :Data category / sub-category: 0 / 20
+:Template schema: ``csv2bufr-template-v2.json``
 :Header rows: 1 (column names in row 1)
 :Sample data: :sample:`climat.csv`
 

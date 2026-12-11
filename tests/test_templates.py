@@ -44,8 +44,7 @@ def _doc_pages() -> dict:
         pages[template] = {
             'page': page.name,
             'title': text.splitlines()[0].strip(),
-            'version': (_field(text, 'Version')
-                        or _field(text, 'Template version')),
+            'version': _field(text, 'Template version'),
             'sample': sample.group(1) if sample else None
         }
     return pages
@@ -84,8 +83,8 @@ def test_template_documented(path):
 @pytest.mark.parametrize('name', sorted(DOCS))
 def test_doc_version_matches(name):
     doc_version = DOCS[name]['version']
-    if doc_version is None:
-        pytest.skip(f"{DOCS[name]['page']} gives no version")
+    assert doc_version is not None, \
+        f"{DOCS[name]['page']} has no :Template version: field"
     version = _load(name)['metadata']['version']
     assert doc_version == version, \
         f"{DOCS[name]['page']} gives version {doc_version}, " \
